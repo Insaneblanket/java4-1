@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="input1" placeholder="enter a number">
+    
+    <button onclick="findSqrt()">find square root</button>
+    
+    <br>
+    
+    Square root is <p id="pid2"></p>
+
+    <script>
+
+        function findSqrt(){
+            var num = document.getElementById("input1").value 
+            document.getElementById("pid2").innerHTML = Math.sqrt(num)
+        }
+    </script>
+
+</body>
+</html>
